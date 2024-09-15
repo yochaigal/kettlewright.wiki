@@ -17,6 +17,8 @@ Navigate to your character's page, then click edit. From the character edit scre
 
 ## Item Management
 
+### Adding Items
+
 * To add a stock item from the Cairn 2e Player's Guide, click the "Marketplace" button and the following window will appear:
 
 <img src="https://github.com/user-attachments/assets/cf99b54a-ccee-43b7-820a-dc2814bfb101" width="309" height="414">
@@ -40,4 +42,11 @@ Navigate to your character's page, then click edit. From the character edit scre
 * Write the item's description, if necessary. 
 * Click "Add item" to finish adding the time. Don't forget to click "Save" in the character edit screen!
 
+### Marking Uses or Charges
+
+* When marking a use (such as for a Ration or Torch) or when subtracting a charge from a Relic, click the minus or plus button next to that item. 
+
+### Deleting Items
+
 ## Containers
+
