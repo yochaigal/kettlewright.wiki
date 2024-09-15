@@ -2,8 +2,8 @@ Welcome to the Kettlewright wiki!
 
 FAQ
 
-* [Creating & Managing Characters](Characters)
-* [Using Containers](Containers)
+* [Creating Characters](Creating Characters)
+* [Editing Characters](Editing Characters)
 * [Party Management](Parties)
 * [Rolling Dice](Dice)
 * [Warden Tools](Tools)
