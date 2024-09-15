@@ -5,5 +5,5 @@ FAQ
 * Creating Characters
 * Adding Containers
 * Exporting/Importing Characters
-* Party Management
+* [Party Management](Parties)
 * 
