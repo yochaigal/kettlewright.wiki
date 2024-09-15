@@ -2,7 +2,7 @@ Welcome to the Kettlewright wiki!
 
 FAQ
 
-* [Creating & Managing Player Characters](Characters)
+* [Creating & Managing Characters](Characters)
 * [Using Containers](Containers)
 * [Party Management](Parties)
 * [Rolling Dice](Dice)
