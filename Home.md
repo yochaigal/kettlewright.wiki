@@ -2,7 +2,7 @@ Welcome to the Kettlewright wiki!
 
 FAQ
 
-* [Creating Characters](Creating Characters)
+* [Creating Characters](CreatingCharacters)
 * [Editing Characters](Editing Characters)
 * [Party Management](Parties)
 * [Rolling Dice](Dice)
