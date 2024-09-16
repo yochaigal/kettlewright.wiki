@@ -1,7 +1,5 @@
 
-# Creating Characters
-
-Navigate to the Kettlewright home page and click the "[New Character](https://kettlewright.com/new_character/)" button. There are three different methods for generating a character:
+To create a new character, navigate to the Kettlewright home page and click the "[New Character](https://kettlewright.com/new_character/)" button. There are three different methods for generating a character:
 
 * Click the "Roll All" button and throw caution to the wind! The character's background, name, image, traits, and table results are all randomly generated.  
 
