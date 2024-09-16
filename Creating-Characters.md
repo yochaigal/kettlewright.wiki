@@ -1,5 +1,5 @@
 
-## Creating Characters
+# Creating Characters
 
 Navigate to the Kettlewright home page and click the "[New Character](https://kettlewright.com/new_character/)" button. There are three different methods for generating a character:
 
