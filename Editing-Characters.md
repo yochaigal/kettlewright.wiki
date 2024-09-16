@@ -1,6 +1,5 @@
-# Character Edit Screen
 
-Navigate to your character's page and click "Edit." From here, you can:
+To make a change to a character, navigate to their page and click "Edit." From here, you can:
 
 * Change the character's name
 * Modify Attributes (STR, DEX, WIL)
