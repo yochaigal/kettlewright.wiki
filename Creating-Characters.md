@@ -14,4 +14,10 @@ To create a new character, navigate to the Kettlewright home page and click the 
 * Click the "Reset" button at the top of the screen to fully reset all results!
 * You can give your character a custom name or background by selecting the appropriate drop-down button and scrolling to the bottom of the list. 
 
+### Rolling Dice
+
+Players can roll dice directly from the character screen! They can either:
+* Click on the associated dice icon next to a particular item
+* click the larger dice icon below the edit button.
+
 > Note: once saved, you'll still be able to change the character's name, but not their background!
