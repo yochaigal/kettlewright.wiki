@@ -23,12 +23,16 @@ Navigate to your character's page and click "Edit." From here, you can:
 * To add a stock item from the Cairn 2e Player's Guide, click "Marketplace." A window will appear:
 
 <img src="https://github.com/user-attachments/assets/cf99b54a-ccee-43b7-820a-dc2814bfb101" width="309" height="414">
+<br>
+<br>
 
 * Select one or more items at their default value; the cost is subtracted from your available Gold.
 * Click "Buy" to finish adding the item. Don't forget to click "Save" on the character edit screen.
 * To add a custom item, click "+ Item." A window will appear:
 
 <img src="https://github.com/user-attachments/assets/fef6e114-1286-4ccc-bb4b-590155694c1f" width="309" height="414">
+<br>
+<br>
 
 * Enter the item's name.
 * Select appropriate tags (size, damage, etc.). "Bonus defense" indicates that the Armor tag includes a "+" before it (e.g., "+1 Armor").
@@ -50,6 +54,8 @@ Navigate to your character's page and click "Edit." From here, you can:
 Containers are creatures or objects (cart, wagon, horse, etc.) that provide additional inventory slots. Characters can move items between the "Main" inventory and containers. Some backgrounds start with a container by default. To create a container, click "+Container." A window will appear:
 
 <img src="https://github.com/user-attachments/assets/24b74d52-32c4-4782-a660-cc1061afe2db" width="500" height="300">
+<br>
+<br>
 
 * Enter the container's name (e.g., cart, a horse's name).
 * Specify the number of inventory slots the container can hold (e.g., a cart can hold 4 slots).
