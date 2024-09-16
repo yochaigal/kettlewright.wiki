@@ -14,4 +14,6 @@ Navigate to the Kettlewright home page and click the "[New Character](https://ke
 * Click the avatar image (next to "New Character") to select an portrait for your character, or link to a custom image URL!
 * Click the "Swap once..." buttons to swap any two Attributes (STR, DEX, or WIL) as per the Cairn rules. 
 * Click the "Reset" button at the top of the screen to fully reset all results!
-* You can give your character a custom name or background by selecting the appropriate drop-down button and scrolling to the bottom of the list. Note: once saved, you'll still be able to change the character's name but not their background!
+* You can give your character a custom name or background by selecting the appropriate drop-down button and scrolling to the bottom of the list. 
+
+> Note: once saved, you'll still be able to change the character's name, but not their background!
