@@ -15,3 +15,6 @@ Characters can join parties with those of other players. There, they will be abl
 
 <img src="https://github.com/user-attachments/assets/9a7e1663-e447-401e-b6fa-6db9e433036b" width="456" height="539">
 
+
+> Note: if you're not seeing your fellow party member's dice rolls, try refreshing your browser window.
+
