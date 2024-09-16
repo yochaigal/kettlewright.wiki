@@ -16,7 +16,11 @@ Navigate to your character's page and click "Edit." From here, you can:
 * Join a party
 * Export to JSON
 
-## Item Management
+## Joining a Party
+
+* Once a party [has been created](https://github.com/yochaigal/kettlewright/wiki/Parties), copy the join code and edit your character screen. Add the code to "Party" field at the bottom of the page.
+
+## Inventory
 
 ### Adding Items
 
