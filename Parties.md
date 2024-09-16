@@ -1,5 +1,3 @@
-# Parties
-
 Characters can join parties with those of other players. There, they will be able to see one another's character sheets, maintain a shared party inventory, and keep notes.
 
 
